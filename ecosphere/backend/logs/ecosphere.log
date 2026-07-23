@@ -1,0 +1,3889 @@
+2026-07-24 00:07:34 [EcoSphereHikariPool housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - EcoSphereHikariPool - Thread starvation or clock leap detected (housekeeper delta=23m26s560ms877µs).
+2026-07-24 00:21:54 [EcoSphereHikariPool housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - EcoSphereHikariPool - Thread starvation or clock leap detected (housekeeper delta=13m49s368ms519µs400ns).
+2026-07-24 00:22:56 [restartedMain] INFO  com.ecosphere.EcoSphereApplication - Starting EcoSphereApplication using Java 22 with PID 13732 (C:\Users\soumi\Desktop\EcoSphere\ecosphere\backend\target\classes started by soumi in C:\Users\soumi\Desktop\EcoSphere\ecosphere\backend)
+2026-07-24 00:22:56 [restartedMain] DEBUG com.ecosphere.EcoSphereApplication - Running with Spring Boot v3.2.4, Spring v6.1.5
+2026-07-24 00:22:56 [restartedMain] INFO  com.ecosphere.EcoSphereApplication - No active profile set, falling back to 1 default profile: "default"
+2026-07-24 00:22:56 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-07-24 00:22:56 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-07-24 00:22:58 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-24 00:22:58 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 247 ms. Found 27 JPA repository interfaces.
+2026-07-24 00:22:59 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-07-24 00:22:59 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-24 00:22:59 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.19]
+2026-07-24 00:23:00 [restartedMain] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-07-24 00:23:00 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3385 ms
+2026-07-24 00:23:00 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-07-24 00:23:00 [restartedMain] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-07-24 00:23:00 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-07-24 00:23:01 [restartedMain] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-24 00:23:01 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - EcoSphereHikariPool - Starting...
+2026-07-24 00:23:01 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - EcoSphereHikariPool - Added connection com.mysql.cj.jdbc.ConnectionImpl@4afa2769
+2026-07-24 00:23:01 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - EcoSphereHikariPool - Start completed.
+2026-07-24 00:23:01 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-24 00:23:03 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-24 00:23:04 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-24 00:23:04 [restartedMain] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-24 00:23:05 [restartedMain] DEBUG c.e.security.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+2026-07-24 00:23:09 [restartedMain] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 3 endpoint(s) beneath base path '/actuator'
+2026-07-24 00:23:09 [restartedMain] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@3603f49f, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@54e8be2a, org.springframework.security.web.context.SecurityContextHolderFilter@7e81b1d4, org.springframework.security.web.header.HeaderWriterFilter@1cec457c, org.springframework.web.filter.CorsFilter@586611b5, org.springframework.security.web.authentication.logout.LogoutFilter@78f1ac59, com.ecosphere.security.JwtAuthenticationFilter@13114386, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@3313c762, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@2aee7c38, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@8669d41, org.springframework.security.web.session.SessionManagementFilter@2c1c4bbf, org.springframework.security.web.access.ExceptionTranslationFilter@6e4528cb, org.springframework.security.web.access.intercept.AuthorizationFilter@576f0d58]
+2026-07-24 00:23:10 [restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2026-07-24 00:23:10 [restartedMain] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-07-24 00:23:10 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-24 00:23:10 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - EcoSphereHikariPool - Shutdown initiated...
+2026-07-24 00:23:10 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - EcoSphereHikariPool - Shutdown completed.
+2026-07-24 00:23:10 [restartedMain] INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-07-24 00:23:10 [restartedMain] ERROR o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2026-07-24 00:55:07 [restartedMain] INFO  com.ecosphere.EcoSphereApplication - Starting EcoSphereApplication using Java 22 with PID 10456 (C:\Users\soumi\Desktop\EcoSphere\ecosphere\backend\target\classes started by soumi in C:\Users\soumi\Desktop\EcoSphere\ecosphere\backend)
+2026-07-24 00:55:07 [restartedMain] DEBUG com.ecosphere.EcoSphereApplication - Running with Spring Boot v3.2.4, Spring v6.1.5
+2026-07-24 00:55:07 [restartedMain] INFO  com.ecosphere.EcoSphereApplication - No active profile set, falling back to 1 default profile: "default"
+2026-07-24 00:55:07 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-07-24 00:55:07 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-07-24 00:55:08 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-24 00:55:09 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 303 ms. Found 27 JPA repository interfaces.
+2026-07-24 00:55:10 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-07-24 00:55:10 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-24 00:55:10 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.19]
+2026-07-24 00:55:10 [restartedMain] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-07-24 00:55:10 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3307 ms
+2026-07-24 00:55:10 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-07-24 00:55:10 [restartedMain] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-07-24 00:55:10 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-07-24 00:55:11 [restartedMain] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-24 00:55:11 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - EcoSphereHikariPool - Starting...
+2026-07-24 00:55:11 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - EcoSphereHikariPool - Added connection com.mysql.cj.jdbc.ConnectionImpl@5720a0e6
+2026-07-24 00:55:11 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - EcoSphereHikariPool - Start completed.
+2026-07-24 00:55:11 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-24 00:55:13 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-24 00:55:14 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-24 00:55:14 [restartedMain] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-24 00:55:15 [restartedMain] DEBUG c.e.security.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+2026-07-24 00:55:18 [restartedMain] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 3 endpoint(s) beneath base path '/actuator'
+2026-07-24 00:55:18 [restartedMain] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@2724c1b2, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@58ce64d9, org.springframework.security.web.context.SecurityContextHolderFilter@556850ad, org.springframework.security.web.header.HeaderWriterFilter@4c42e253, org.springframework.web.filter.CorsFilter@648f3bf1, org.springframework.security.web.authentication.logout.LogoutFilter@5a98ee8d, com.ecosphere.security.JwtAuthenticationFilter@5d3a0749, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@7c05c2d1, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@1bb43575, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@de6ec97, org.springframework.security.web.session.SessionManagementFilter@69ac4e94, org.springframework.security.web.access.ExceptionTranslationFilter@63562281, org.springframework.security.web.access.intercept.AuthorizationFilter@779e0c81]
+2026-07-24 00:55:19 [restartedMain] INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-07-24 00:55:19 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/api'
+2026-07-24 00:55:19 [restartedMain] INFO  com.ecosphere.EcoSphereApplication - Started EcoSphereApplication in 13.159 seconds (process running for 13.765)
+2026-07-24 01:28:15 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-24 01:28:15 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-07-24 01:28:15 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 179 ms
+2026-07-24 01:28:17 [http-nio-8080-exec-1] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.ecosphere.common.response.ApiResponse<com.ecosphere.dto.auth.AuthResponse>> com.ecosphere.controller.AuthController.register(com.ecosphere.dto.auth.RegisterRequest): [Field error in object 'registerRequest' on field 'password': rejected value [Soumili04*#@]; codes [Pattern.registerRequest.password,Pattern.password,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [registerRequest.password,password]; arguments []; default message [password],[Ljakarta.validation.constraints.Pattern$Flag;@7bd2580c,^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]+$]; default message [Password must contain uppercase, lowercase, digit and special character]] ]
+2026-07-24 01:28:40 [http-nio-8080-exec-3] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.ecosphere.common.response.ApiResponse<com.ecosphere.dto.auth.AuthResponse>> com.ecosphere.controller.AuthController.register(com.ecosphere.dto.auth.RegisterRequest): [Field error in object 'registerRequest' on field 'password': rejected value [Soumili04]; codes [Pattern.registerRequest.password,Pattern.password,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [registerRequest.password,password]; arguments []; default message [password],[Ljakarta.validation.constraints.Pattern$Flag;@7bd2580c,^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]+$]; default message [Password must contain uppercase, lowercase, digit and special character]] ]
+2026-07-24 01:34:28 [http-nio-8080-exec-2] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.ecosphere.common.response.ApiResponse<com.ecosphere.dto.auth.AuthResponse>> com.ecosphere.controller.AuthController.register(com.ecosphere.dto.auth.RegisterRequest): [Field error in object 'registerRequest' on field 'password': rejected value [Soumili04*#@]; codes [Pattern.registerRequest.password,Pattern.password,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [registerRequest.password,password]; arguments []; default message [password],[Ljakarta.validation.constraints.Pattern$Flag;@7bd2580c,^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]+$]; default message [Password must contain uppercase, lowercase, digit and special character]] ]
+2026-07-24 01:37:05 [http-nio-8080-exec-5] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.ecosphere.common.response.ApiResponse<com.ecosphere.dto.auth.AuthResponse>> com.ecosphere.controller.AuthController.register(com.ecosphere.dto.auth.RegisterRequest): [Field error in object 'registerRequest' on field 'password': rejected value [Soumili04]; codes [Pattern.registerRequest.password,Pattern.password,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [registerRequest.password,password]; arguments []; default message [password],[Ljakarta.validation.constraints.Pattern$Flag;@7bd2580c,^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]+$]; default message [Password must contain uppercase, lowercase, digit and special character]] ]
+2026-07-24 01:38:18 [http-nio-8080-exec-4] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.ecosphere.common.response.ApiResponse<com.ecosphere.dto.auth.AuthResponse>> com.ecosphere.controller.AuthController.register(com.ecosphere.dto.auth.RegisterRequest): [Field error in object 'registerRequest' on field 'password': rejected value [Soumili04]; codes [Pattern.registerRequest.password,Pattern.password,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [registerRequest.password,password]; arguments []; default message [password],[Ljakarta.validation.constraints.Pattern$Flag;@7bd2580c,^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]+$]; default message [Password must contain uppercase, lowercase, digit and special character]] ]
+2026-07-24 01:38:27 [http-nio-8080-exec-7] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.ecosphere.common.response.ApiResponse<com.ecosphere.dto.auth.AuthResponse>> com.ecosphere.controller.AuthController.register(com.ecosphere.dto.auth.RegisterRequest): [Field error in object 'registerRequest' on field 'password': rejected value [Soumili04]; codes [Pattern.registerRequest.password,Pattern.password,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [registerRequest.password,password]; arguments []; default message [password],[Ljakarta.validation.constraints.Pattern$Flag;@7bd2580c,^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]+$]; default message [Password must contain uppercase, lowercase, digit and special character]] ]
+2026-07-24 01:39:45 [http-nio-8080-exec-8] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.ecosphere.common.response.ApiResponse<com.ecosphere.dto.auth.AuthResponse>> com.ecosphere.controller.AuthController.register(com.ecosphere.dto.auth.RegisterRequest): [Field error in object 'registerRequest' on field 'password': rejected value [Soumili04]; codes [Pattern.registerRequest.password,Pattern.password,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [registerRequest.password,password]; arguments []; default message [password],[Ljakarta.validation.constraints.Pattern$Flag;@7bd2580c,^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]+$]; default message [Password must contain uppercase, lowercase, digit and special character]] ]
+2026-07-24 01:42:11 [http-nio-8080-exec-6] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.ecosphere.common.response.ApiResponse<com.ecosphere.dto.auth.AuthResponse>> com.ecosphere.controller.AuthController.register(com.ecosphere.dto.auth.RegisterRequest): [Field error in object 'registerRequest' on field 'password': rejected value [Soumili04]; codes [Pattern.registerRequest.password,Pattern.password,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [registerRequest.password,password]; arguments []; default message [password],[Ljakarta.validation.constraints.Pattern$Flag;@7bd2580c,^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]+$]; default message [Password must contain uppercase, lowercase, digit and special character]] ]
+2026-07-24 01:43:01 [http-nio-8080-exec-9] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.ecosphere.common.response.ApiResponse<com.ecosphere.dto.auth.AuthResponse>> com.ecosphere.controller.AuthController.register(com.ecosphere.dto.auth.RegisterRequest): [Field error in object 'registerRequest' on field 'password': rejected value [Soumili04]; codes [Pattern.registerRequest.password,Pattern.password,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [registerRequest.password,password]; arguments []; default message [password],[Ljakarta.validation.constraints.Pattern$Flag;@7bd2580c,^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]+$]; default message [Password must contain uppercase, lowercase, digit and special character]] ]
+2026-07-24 01:43:03 [http-nio-8080-exec-10] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.ecosphere.common.response.ApiResponse<com.ecosphere.dto.auth.AuthResponse>> com.ecosphere.controller.AuthController.register(com.ecosphere.dto.auth.RegisterRequest): [Field error in object 'registerRequest' on field 'password': rejected value [Soumili04]; codes [Pattern.registerRequest.password,Pattern.password,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [registerRequest.password,password]; arguments []; default message [password],[Ljakarta.validation.constraints.Pattern$Flag;@7bd2580c,^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]+$]; default message [Password must contain uppercase, lowercase, digit and special character]] ]
+2026-07-24 01:43:53 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted) 
+    limit
+        ?
+2026-07-24 01:43:54 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.employee_id=? 
+        and not(u1_0.deleted) 
+    limit
+        ?
+2026-07-24 01:43:54 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    /* insert for
+        com.ecosphere.entity.User */insert 
+    into
+        users (avatar_url, created_at, created_by, date_of_joining, deleted, department_id, email, email_verified, employee_id, first_name, gender, is_active, job_title, last_name, password_hash, phone, redeemable_points, role, updated_at, updated_by, xp_points) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-07-24 01:43:54 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    /* insert for
+        com.ecosphere.entity.NotificationSetting */insert 
+    into
+        notification_settings (badge_unlock, challenge_approval, compliance_issue, csr_approval, email_enabled, in_app_enabled, policy_reminder, reward_redemption, updated_at, user_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-07-24 01:43:55 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    /* insert for
+        com.ecosphere.entity.RefreshToken */insert 
+    into
+        refresh_tokens (created_at, expires_at, revoked, token, user_id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-07-24 01:43:55 [http-nio-8080-exec-1] INFO  com.ecosphere.service.AuthService - New user registered: soumili@gmail.com
+2026-07-24 01:43:56 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 01:43:56 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    /* UPDATE
+        RefreshToken rt 
+    SET
+        rt.revoked = true 
+    WHERE
+        rt.user = :user */ update refresh_tokens 
+    set
+        revoked=1 
+    where
+        user_id=?
+2026-07-24 01:43:56 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    /* insert for
+        com.ecosphere.entity.RefreshToken */insert 
+    into
+        refresh_tokens (created_at, expires_at, revoked, token, user_id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-07-24 01:43:56 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 01:43:56 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        count(n1_0.id) 
+    from
+        notifications n1_0 
+    left join
+        users r1_0 
+            on r1_0.id=n1_0.recipient_id 
+    where
+        r1_0.id=? 
+        and not(n1_0.is_read) 
+        and not(n1_0.deleted)
+2026-07-24 01:45:54 [restartedMain] INFO  com.ecosphere.EcoSphereApplication - Starting EcoSphereApplication using Java 22 with PID 1460 (C:\Users\soumi\Desktop\EcoSphere\ecosphere\backend\target\classes started by soumi in C:\Users\soumi\Desktop\EcoSphere\ecosphere\backend)
+2026-07-24 01:45:54 [restartedMain] DEBUG com.ecosphere.EcoSphereApplication - Running with Spring Boot v3.2.4, Spring v6.1.5
+2026-07-24 01:45:54 [restartedMain] INFO  com.ecosphere.EcoSphereApplication - No active profile set, falling back to 1 default profile: "default"
+2026-07-24 01:45:54 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-07-24 01:45:54 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-07-24 01:45:57 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-24 01:45:57 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 266 ms. Found 27 JPA repository interfaces.
+2026-07-24 01:45:58 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-07-24 01:45:58 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-24 01:45:58 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.19]
+2026-07-24 01:45:58 [restartedMain] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-07-24 01:45:58 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 4108 ms
+2026-07-24 01:45:59 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-07-24 01:45:59 [restartedMain] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-07-24 01:45:59 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-07-24 01:45:59 [restartedMain] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-24 01:46:00 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - EcoSphereHikariPool - Starting...
+2026-07-24 01:46:00 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - EcoSphereHikariPool - Added connection com.mysql.cj.jdbc.ConnectionImpl@661f974e
+2026-07-24 01:46:00 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - EcoSphereHikariPool - Start completed.
+2026-07-24 01:46:00 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-24 01:46:02 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-24 01:46:03 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-24 01:46:04 [restartedMain] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-24 01:46:05 [restartedMain] DEBUG c.e.security.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+2026-07-24 01:46:08 [restartedMain] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 3 endpoint(s) beneath base path '/actuator'
+2026-07-24 01:46:08 [restartedMain] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@6f2e8f22, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@fc73cd8, org.springframework.security.web.context.SecurityContextHolderFilter@7552017c, org.springframework.security.web.header.HeaderWriterFilter@3c612916, org.springframework.web.filter.CorsFilter@40761fcb, org.springframework.security.web.authentication.logout.LogoutFilter@279b3c83, com.ecosphere.security.JwtAuthenticationFilter@122c3a90, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@229cf455, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@362d07e1, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@41b1f0f4, org.springframework.security.web.session.SessionManagementFilter@7f56516c, org.springframework.security.web.access.ExceptionTranslationFilter@4eab210f, org.springframework.security.web.access.intercept.AuthorizationFilter@35214f54]
+2026-07-24 01:46:09 [restartedMain] INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-07-24 01:46:09 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/api'
+2026-07-24 01:46:09 [restartedMain] INFO  com.ecosphere.EcoSphereApplication - Started EcoSphereApplication in 15.842 seconds (process running for 16.602)
+2026-07-24 01:51:16 [http-nio-8080-exec-4] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-24 01:51:16 [http-nio-8080-exec-4] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-07-24 01:51:16 [http-nio-8080-exec-4] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 102 ms
+2026-07-24 01:51:16 [http-nio-8080-exec-4] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.ecosphere.common.response.ApiResponse<com.ecosphere.dto.auth.AuthResponse>> com.ecosphere.controller.AuthController.register(com.ecosphere.dto.auth.RegisterRequest) with 2 errors: [Field error in object 'registerRequest' on field 'password': rejected value [mili04]; codes [Size.registerRequest.password,Size.password,Size.java.lang.String,Size]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [registerRequest.password,password]; arguments []; default message [password],64,8]; default message [Password must be 8-64 characters]] [Field error in object 'registerRequest' on field 'password': rejected value [mili04]; codes [Pattern.registerRequest.password,Pattern.password,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [registerRequest.password,password]; arguments []; default message [password],[Ljakarta.validation.constraints.Pattern$Flag;@55ca227a,^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]+$]; default message [Password must contain uppercase, lowercase, digit and special character]] ]
+2026-07-24 01:51:44 [http-nio-8080-exec-2] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.ecosphere.common.response.ApiResponse<com.ecosphere.dto.auth.AuthResponse>> com.ecosphere.controller.AuthController.register(com.ecosphere.dto.auth.RegisterRequest): [Field error in object 'registerRequest' on field 'password': rejected value [Soumili04]; codes [Pattern.registerRequest.password,Pattern.password,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [registerRequest.password,password]; arguments []; default message [password],[Ljakarta.validation.constraints.Pattern$Flag;@55ca227a,^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]+$]; default message [Password must contain uppercase, lowercase, digit and special character]] ]
+2026-07-24 01:51:45 [http-nio-8080-exec-3] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.ecosphere.common.response.ApiResponse<com.ecosphere.dto.auth.AuthResponse>> com.ecosphere.controller.AuthController.register(com.ecosphere.dto.auth.RegisterRequest): [Field error in object 'registerRequest' on field 'password': rejected value [Soumili04]; codes [Pattern.registerRequest.password,Pattern.password,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [registerRequest.password,password]; arguments []; default message [password],[Ljakarta.validation.constraints.Pattern$Flag;@55ca227a,^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]+$]; default message [Password must contain uppercase, lowercase, digit and special character]] ]
+2026-07-24 01:51:46 [http-nio-8080-exec-1] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.ecosphere.common.response.ApiResponse<com.ecosphere.dto.auth.AuthResponse>> com.ecosphere.controller.AuthController.register(com.ecosphere.dto.auth.RegisterRequest): [Field error in object 'registerRequest' on field 'password': rejected value [Soumili04]; codes [Pattern.registerRequest.password,Pattern.password,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [registerRequest.password,password]; arguments []; default message [password],[Ljakarta.validation.constraints.Pattern$Flag;@55ca227a,^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]+$]; default message [Password must contain uppercase, lowercase, digit and special character]] ]
+2026-07-24 01:51:47 [http-nio-8080-exec-5] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.ecosphere.common.response.ApiResponse<com.ecosphere.dto.auth.AuthResponse>> com.ecosphere.controller.AuthController.register(com.ecosphere.dto.auth.RegisterRequest): [Field error in object 'registerRequest' on field 'password': rejected value [Soumili04]; codes [Pattern.registerRequest.password,Pattern.password,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [registerRequest.password,password]; arguments []; default message [password],[Ljakarta.validation.constraints.Pattern$Flag;@55ca227a,^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]+$]; default message [Password must contain uppercase, lowercase, digit and special character]] ]
+2026-07-24 01:51:47 [http-nio-8080-exec-6] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.ecosphere.common.response.ApiResponse<com.ecosphere.dto.auth.AuthResponse>> com.ecosphere.controller.AuthController.register(com.ecosphere.dto.auth.RegisterRequest): [Field error in object 'registerRequest' on field 'password': rejected value [Soumili04]; codes [Pattern.registerRequest.password,Pattern.password,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [registerRequest.password,password]; arguments []; default message [password],[Ljakarta.validation.constraints.Pattern$Flag;@55ca227a,^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]+$]; default message [Password must contain uppercase, lowercase, digit and special character]] ]
+2026-07-24 01:54:43 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 01:54:44 [http-nio-8080-exec-8] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.security.authentication.BadCredentialsException: Bad credentials]
+2026-07-24 01:54:55 [File Watcher] INFO  o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 230 class path changes (0 additions, 230 deletions, 0 modifications)
+2026-07-24 01:54:55 [Thread-5] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-24 01:54:55 [Thread-5] INFO  com.zaxxer.hikari.HikariDataSource - EcoSphereHikariPool - Shutdown initiated...
+2026-07-24 01:54:55 [Thread-5] INFO  com.zaxxer.hikari.HikariDataSource - EcoSphereHikariPool - Shutdown completed.
+2026-07-24 01:56:46 [restartedMain] INFO  com.ecosphere.EcoSphereApplication - Starting EcoSphereApplication using Java 22 with PID 1460 (C:\Users\soumi\Desktop\EcoSphere\ecosphere\backend\target\classes started by soumi in C:\Users\soumi\Desktop\EcoSphere\ecosphere\backend)
+2026-07-24 01:56:46 [restartedMain] DEBUG com.ecosphere.EcoSphereApplication - Running with Spring Boot v3.2.4, Spring v6.1.5
+2026-07-24 01:56:46 [restartedMain] INFO  com.ecosphere.EcoSphereApplication - No active profile set, falling back to 1 default profile: "default"
+2026-07-24 01:56:46 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-07-24 01:56:46 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-07-24 01:56:48 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-24 01:56:48 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 228 ms. Found 27 JPA repository interfaces.
+2026-07-24 01:56:50 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-07-24 01:56:50 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-24 01:56:50 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.19]
+2026-07-24 01:56:50 [restartedMain] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-07-24 01:56:50 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 4178 ms
+2026-07-24 01:56:50 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-07-24 01:56:51 [restartedMain] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-07-24 01:56:51 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-07-24 01:56:51 [restartedMain] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-24 01:56:51 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - EcoSphereHikariPool - Starting...
+2026-07-24 01:56:51 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - EcoSphereHikariPool - Added connection com.mysql.cj.jdbc.ConnectionImpl@4ad4065e
+2026-07-24 01:56:51 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - EcoSphereHikariPool - Start completed.
+2026-07-24 01:56:51 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-24 01:56:53 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-24 01:56:54 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-24 01:56:55 [restartedMain] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-24 01:56:56 [restartedMain] DEBUG c.e.security.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+2026-07-24 01:56:58 [restartedMain] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 3 endpoint(s) beneath base path '/actuator'
+2026-07-24 01:56:59 [restartedMain] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@27431b, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@33dda892, org.springframework.security.web.context.SecurityContextHolderFilter@2ac15b8b, org.springframework.security.web.header.HeaderWriterFilter@2c5b54f2, org.springframework.web.filter.CorsFilter@73981244, org.springframework.security.web.authentication.logout.LogoutFilter@38e05ec7, com.ecosphere.security.JwtAuthenticationFilter@29e9f12, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@b6c24d2, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@47e83a53, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@196063e9, org.springframework.security.web.session.SessionManagementFilter@5a98ee8d, org.springframework.security.web.access.ExceptionTranslationFilter@9ced153, org.springframework.security.web.access.intercept.AuthorizationFilter@3c612916]
+2026-07-24 01:56:59 [restartedMain] INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-07-24 01:57:00 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/api'
+2026-07-24 01:57:00 [restartedMain] INFO  com.ecosphere.EcoSphereApplication - Started EcoSphereApplication in 15.413 seconds (process running for 16.516)
+2026-07-24 02:00:00 [scheduling-1] DEBUG org.hibernate.SQL - 
+    /* DELETE 
+    FROM
+        Notification n 
+    WHERE
+        n.deleted = true */ delete 
+    from
+        notifications 
+    where
+        deleted=1
+2026-07-24 02:00:00 [scheduling-1] DEBUG c.ecosphere.scheduler.EsgScheduler - Notification cleanup complete
+2026-07-24 02:01:38 [EcoSphereHikariPool housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - EcoSphereHikariPool - Thread starvation or clock leap detected (housekeeper delta=1m46s425ms642µs600ns).
+2026-07-24 02:03:43 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-24 02:03:43 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-07-24 02:03:43 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 4 ms
+2026-07-24 02:03:44 [http-nio-8080-exec-1] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.ecosphere.common.response.ApiResponse<com.ecosphere.dto.auth.AuthResponse>> com.ecosphere.controller.AuthController.register(com.ecosphere.dto.auth.RegisterRequest): [Field error in object 'registerRequest' on field 'password': rejected value [Soumili04*#@]; codes [Pattern.registerRequest.password,Pattern.password,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [registerRequest.password,password]; arguments []; default message [password],[Ljakarta.validation.constraints.Pattern$Flag;@1210ad3e,^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]+$]; default message [Password must contain uppercase, lowercase, digit and special character]] ]
+2026-07-24 02:04:03 [http-nio-8080-exec-3] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.ecosphere.common.response.ApiResponse<com.ecosphere.dto.auth.AuthResponse>> com.ecosphere.controller.AuthController.register(com.ecosphere.dto.auth.RegisterRequest): [Field error in object 'registerRequest' on field 'password': rejected value [Soumili04]; codes [Pattern.registerRequest.password,Pattern.password,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [registerRequest.password,password]; arguments []; default message [password],[Ljakarta.validation.constraints.Pattern$Flag;@1210ad3e,^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]+$]; default message [Password must contain uppercase, lowercase, digit and special character]] ]
+2026-07-24 02:04:04 [http-nio-8080-exec-5] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.ecosphere.common.response.ApiResponse<com.ecosphere.dto.auth.AuthResponse>> com.ecosphere.controller.AuthController.register(com.ecosphere.dto.auth.RegisterRequest): [Field error in object 'registerRequest' on field 'password': rejected value [Soumili04]; codes [Pattern.registerRequest.password,Pattern.password,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [registerRequest.password,password]; arguments []; default message [password],[Ljakarta.validation.constraints.Pattern$Flag;@1210ad3e,^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]+$]; default message [Password must contain uppercase, lowercase, digit and special character]] ]
+2026-07-24 02:04:23 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted) 
+    limit
+        ?
+2026-07-24 02:04:23 [http-nio-8080-exec-7] WARN  c.e.exception.GlobalExceptionHandler - Conflict: Email already in use: soumili@gmail.com
+2026-07-24 02:04:23 [http-nio-8080-exec-7] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [com.ecosphere.exception.ConflictException: Email already in use: soumili@gmail.com]
+2026-07-24 02:04:32 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted) 
+    limit
+        ?
+2026-07-24 02:04:32 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.employee_id=? 
+        and not(u1_0.deleted) 
+    limit
+        ?
+2026-07-24 02:04:32 [http-nio-8080-exec-9] WARN  c.e.exception.GlobalExceptionHandler - Conflict: Employee ID already in use: 01
+2026-07-24 02:04:32 [http-nio-8080-exec-9] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [com.ecosphere.exception.ConflictException: Employee ID already in use: 01]
+2026-07-24 02:04:52 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted) 
+    limit
+        ?
+2026-07-24 02:04:52 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.employee_id=? 
+        and not(u1_0.deleted) 
+    limit
+        ?
+2026-07-24 02:04:52 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    /* insert for
+        com.ecosphere.entity.User */insert 
+    into
+        users (avatar_url, created_at, created_by, date_of_joining, deleted, department_id, email, email_verified, employee_id, first_name, gender, is_active, job_title, last_name, password_hash, phone, redeemable_points, role, updated_at, updated_by, xp_points) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-07-24 02:04:52 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    /* insert for
+        com.ecosphere.entity.NotificationSetting */insert 
+    into
+        notification_settings (badge_unlock, challenge_approval, compliance_issue, csr_approval, email_enabled, in_app_enabled, policy_reminder, reward_redemption, updated_at, user_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-07-24 02:04:52 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    /* insert for
+        com.ecosphere.entity.RefreshToken */insert 
+    into
+        refresh_tokens (created_at, expires_at, revoked, token, user_id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-07-24 02:04:52 [http-nio-8080-exec-6] INFO  com.ecosphere.service.AuthService - New user registered: soumili04@gmail.com
+2026-07-24 02:04:53 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:04:53 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    /* UPDATE
+        RefreshToken rt 
+    SET
+        rt.revoked = true 
+    WHERE
+        rt.user = :user */ update refresh_tokens 
+    set
+        revoked=1 
+    where
+        user_id=?
+2026-07-24 02:04:53 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    /* insert for
+        com.ecosphere.entity.RefreshToken */insert 
+    into
+        refresh_tokens (created_at, expires_at, revoked, token, user_id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-07-24 02:04:53 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:04:53 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        count(n1_0.id) 
+    from
+        notifications n1_0 
+    left join
+        users r1_0 
+            on r1_0.id=n1_0.recipient_id 
+    where
+        r1_0.id=? 
+        and not(n1_0.is_read) 
+        and not(n1_0.deleted)
+2026-07-24 02:07:42 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:07:42 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:07:42 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:07:42 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        count(n1_0.id) 
+    from
+        notifications n1_0 
+    left join
+        users r1_0 
+            on r1_0.id=n1_0.recipient_id 
+    where
+        r1_0.id=? 
+        and not(n1_0.is_read) 
+        and not(n1_0.deleted)
+2026-07-24 02:07:42 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        SUM(ct.emissionValue) 
+    FROM
+        CarbonTransaction ct 
+    WHERE
+        ct.deleted = false 
+        AND ct.transactionDate BETWEEN :from AND :to */ select
+            sum(ct1_0.emission_value) 
+        from
+            carbon_transactions ct1_0 
+        where
+            ct1_0.deleted=0 
+            and ct1_0.transaction_date between ? and ?
+2026-07-24 02:07:42 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        ds 
+    FROM
+        DepartmentScore ds 
+    WHERE
+        ds.periodYear = :year 
+    ORDER BY
+        ds.totalScore DESC */ select
+            ds1_0.id,
+            ds1_0.calculated_at,
+            ds1_0.created_at,
+            ds1_0.created_by,
+            ds1_0.deleted,
+            ds1_0.department_id,
+            ds1_0.environmental_score,
+            ds1_0.governance_score,
+            ds1_0.period_month,
+            ds1_0.period_year,
+            ds1_0.social_score,
+            ds1_0.total_score,
+            ds1_0.updated_at,
+            ds1_0.updated_by 
+        from
+            department_scores ds1_0 
+        where
+            ds1_0.period_year=? 
+        order by
+            ds1_0.total_score desc
+2026-07-24 02:07:42 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        ci 
+    FROM
+        ComplianceIssue ci 
+    WHERE
+        ci.deleted = false 
+        AND (
+            :status IS NULL 
+            OR ci.status = :status
+        ) 
+        AND (
+            :severity IS NULL 
+            OR ci.severity = :severity
+        ) 
+        AND (
+            :ownerId IS NULL 
+            OR ci.owner.id = :ownerId
+        ) 
+        AND (
+            :deptId IS NULL 
+            OR ci.department.id = :deptId
+        ) */ select
+            ci1_0.id,
+            ci1_0.audit_id,
+            ci1_0.category,
+            ci1_0.created_at,
+            ci1_0.created_by,
+            ci1_0.deleted,
+            ci1_0.department_id,
+            ci1_0.description,
+            ci1_0.due_date,
+            ci1_0.overdue_flagged,
+            ci1_0.owner_id,
+            ci1_0.resolution_note,
+            ci1_0.resolved_at,
+            ci1_0.severity,
+            ci1_0.status,
+            ci1_0.title,
+            ci1_0.updated_at,
+            ci1_0.updated_by 
+        from
+            compliance_issues ci1_0 
+        where
+            ci1_0.deleted=0 
+            and (
+                ? is null 
+                or ci1_0.status=?
+            ) 
+            and (
+                ? is null 
+                or ci1_0.severity=?
+            ) 
+            and (
+                ? is null 
+                or ci1_0.owner_id=?
+            ) 
+            and (
+                ? is null 
+                or ci1_0.department_id=?
+            ) 
+        limit
+            ?, ?
+2026-07-24 02:07:42 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:07:42 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        c 
+    FROM
+        Challenge c 
+    WHERE
+        c.deleted = false 
+        AND c.status = 'ACTIVE' 
+        AND (
+            c.deadline IS NULL 
+            OR c.deadline >= :today
+        ) */ select
+            c1_0.id,
+            c1_0.category_id,
+            c1_0.created_at,
+            c1_0.created_by,
+            c1_0.created_by_user,
+            c1_0.deadline,
+            c1_0.deleted,
+            c1_0.department_id,
+            c1_0.description,
+            c1_0.difficulty,
+            c1_0.evidence_required,
+            c1_0.status,
+            c1_0.title,
+            c1_0.updated_at,
+            c1_0.updated_by,
+            c1_0.xp_reward 
+        from
+            challenges c1_0 
+        where
+            c1_0.deleted=0 
+            and c1_0.status='ACTIVE' 
+            and (
+                c1_0.deadline is null 
+                or c1_0.deadline>=?
+            )
+2026-07-24 02:07:42 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        ds 
+    FROM
+        DepartmentScore ds 
+    WHERE
+        ds.periodYear = :year 
+    ORDER BY
+        ds.totalScore DESC */ select
+            ds1_0.id,
+            ds1_0.calculated_at,
+            ds1_0.created_at,
+            ds1_0.created_by,
+            ds1_0.deleted,
+            ds1_0.department_id,
+            ds1_0.environmental_score,
+            ds1_0.governance_score,
+            ds1_0.period_month,
+            ds1_0.period_year,
+            ds1_0.social_score,
+            ds1_0.total_score,
+            ds1_0.updated_at,
+            ds1_0.updated_by 
+        from
+            department_scores ds1_0 
+        where
+            ds1_0.period_year=? 
+        order by
+            ds1_0.total_score desc
+2026-07-24 02:07:42 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        ds 
+    FROM
+        DepartmentScore ds 
+    WHERE
+        ds.periodYear = :year 
+        AND ds.periodMonth = :month 
+    ORDER BY
+        ds.totalScore DESC */ select
+            ds1_0.id,
+            ds1_0.calculated_at,
+            ds1_0.created_at,
+            ds1_0.created_by,
+            ds1_0.deleted,
+            ds1_0.department_id,
+            ds1_0.environmental_score,
+            ds1_0.governance_score,
+            ds1_0.period_month,
+            ds1_0.period_year,
+            ds1_0.social_score,
+            ds1_0.total_score,
+            ds1_0.updated_at,
+            ds1_0.updated_by 
+        from
+            department_scores ds1_0 
+        where
+            ds1_0.period_year=? 
+            and ds1_0.period_month=? 
+        order by
+            ds1_0.total_score desc
+2026-07-24 02:07:42 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    WHERE
+        u.deleted = false 
+    ORDER BY
+        u.xpPoints DESC */ select
+            u1_0.id,
+            u1_0.avatar_url,
+            u1_0.created_at,
+            u1_0.created_by,
+            u1_0.date_of_joining,
+            u1_0.deleted,
+            u1_0.department_id,
+            u1_0.email,
+            u1_0.email_verified,
+            u1_0.employee_id,
+            u1_0.first_name,
+            u1_0.gender,
+            u1_0.is_active,
+            u1_0.job_title,
+            u1_0.last_name,
+            u1_0.password_hash,
+            u1_0.phone,
+            u1_0.redeemable_points,
+            u1_0.role,
+            u1_0.updated_at,
+            u1_0.updated_by,
+            u1_0.xp_points 
+        from
+            users u1_0 
+        where
+            u1_0.deleted=0 
+        order by
+            u1_0.xp_points desc 
+        limit
+            ?, ?
+2026-07-24 02:07:42 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:07:42 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        SUM(ct.emissionValue) 
+    FROM
+        CarbonTransaction ct 
+    WHERE
+        ct.deleted = false 
+        AND ct.transactionDate BETWEEN :from AND :to */ select
+            sum(ct1_0.emission_value) 
+        from
+            carbon_transactions ct1_0 
+        where
+            ct1_0.deleted=0 
+            and ct1_0.transaction_date between ? and ?
+2026-07-24 02:07:42 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        ci 
+    FROM
+        ComplianceIssue ci 
+    WHERE
+        ci.deleted = false 
+        AND (
+            :status IS NULL 
+            OR ci.status = :status
+        ) 
+        AND (
+            :severity IS NULL 
+            OR ci.severity = :severity
+        ) 
+        AND (
+            :ownerId IS NULL 
+            OR ci.owner.id = :ownerId
+        ) 
+        AND (
+            :deptId IS NULL 
+            OR ci.department.id = :deptId
+        ) */ select
+            ci1_0.id,
+            ci1_0.audit_id,
+            ci1_0.category,
+            ci1_0.created_at,
+            ci1_0.created_by,
+            ci1_0.deleted,
+            ci1_0.department_id,
+            ci1_0.description,
+            ci1_0.due_date,
+            ci1_0.overdue_flagged,
+            ci1_0.owner_id,
+            ci1_0.resolution_note,
+            ci1_0.resolved_at,
+            ci1_0.severity,
+            ci1_0.status,
+            ci1_0.title,
+            ci1_0.updated_at,
+            ci1_0.updated_by 
+        from
+            compliance_issues ci1_0 
+        where
+            ci1_0.deleted=0 
+            and (
+                ? is null 
+                or ci1_0.status=?
+            ) 
+            and (
+                ? is null 
+                or ci1_0.severity=?
+            ) 
+            and (
+                ? is null 
+                or ci1_0.owner_id=?
+            ) 
+            and (
+                ? is null 
+                or ci1_0.department_id=?
+            ) 
+        limit
+            ?, ?
+2026-07-24 02:07:42 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        c 
+    FROM
+        Challenge c 
+    WHERE
+        c.deleted = false 
+        AND c.status = 'ACTIVE' 
+        AND (
+            c.deadline IS NULL 
+            OR c.deadline >= :today
+        ) */ select
+            c1_0.id,
+            c1_0.category_id,
+            c1_0.created_at,
+            c1_0.created_by,
+            c1_0.created_by_user,
+            c1_0.deadline,
+            c1_0.deleted,
+            c1_0.department_id,
+            c1_0.description,
+            c1_0.difficulty,
+            c1_0.evidence_required,
+            c1_0.status,
+            c1_0.title,
+            c1_0.updated_at,
+            c1_0.updated_by,
+            c1_0.xp_reward 
+        from
+            challenges c1_0 
+        where
+            c1_0.deleted=0 
+            and c1_0.status='ACTIVE' 
+            and (
+                c1_0.deadline is null 
+                or c1_0.deadline>=?
+            )
+2026-07-24 02:07:42 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        ds 
+    FROM
+        DepartmentScore ds 
+    WHERE
+        ds.periodYear = :year 
+        AND ds.periodMonth = :month 
+    ORDER BY
+        ds.totalScore DESC */ select
+            ds1_0.id,
+            ds1_0.calculated_at,
+            ds1_0.created_at,
+            ds1_0.created_by,
+            ds1_0.deleted,
+            ds1_0.department_id,
+            ds1_0.environmental_score,
+            ds1_0.governance_score,
+            ds1_0.period_month,
+            ds1_0.period_year,
+            ds1_0.social_score,
+            ds1_0.total_score,
+            ds1_0.updated_at,
+            ds1_0.updated_by 
+        from
+            department_scores ds1_0 
+        where
+            ds1_0.period_year=? 
+            and ds1_0.period_month=? 
+        order by
+            ds1_0.total_score desc
+2026-07-24 02:07:42 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    WHERE
+        u.deleted = false 
+    ORDER BY
+        u.xpPoints DESC */ select
+            u1_0.id,
+            u1_0.avatar_url,
+            u1_0.created_at,
+            u1_0.created_by,
+            u1_0.date_of_joining,
+            u1_0.deleted,
+            u1_0.department_id,
+            u1_0.email,
+            u1_0.email_verified,
+            u1_0.employee_id,
+            u1_0.first_name,
+            u1_0.gender,
+            u1_0.is_active,
+            u1_0.job_title,
+            u1_0.last_name,
+            u1_0.password_hash,
+            u1_0.phone,
+            u1_0.redeemable_points,
+            u1_0.role,
+            u1_0.updated_at,
+            u1_0.updated_by,
+            u1_0.xp_points 
+        from
+            users u1_0 
+        where
+            u1_0.deleted=0 
+        order by
+            u1_0.xp_points desc 
+        limit
+            ?, ?
+2026-07-24 02:08:04 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:08:04 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        SUM(ct.emissionValue) 
+    FROM
+        CarbonTransaction ct 
+    WHERE
+        ct.deleted = false 
+        AND ct.transactionDate BETWEEN :from AND :to */ select
+            sum(ct1_0.emission_value) 
+        from
+            carbon_transactions ct1_0 
+        where
+            ct1_0.deleted=0 
+            and ct1_0.transaction_date between ? and ?
+2026-07-24 02:08:04 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:08:04 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        SUM(ct.emissionValue) 
+    FROM
+        CarbonTransaction ct 
+    WHERE
+        ct.deleted = false 
+        AND ct.transactionDate BETWEEN :from AND :to */ select
+            sum(ct1_0.emission_value) 
+        from
+            carbon_transactions ct1_0 
+        where
+            ct1_0.deleted=0 
+            and ct1_0.transaction_date between ? and ?
+2026-07-24 02:08:08 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:08:08 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        ef 
+    FROM
+        EmissionFactor ef 
+    WHERE
+        ef.deleted = false 
+        AND (
+            :sourceType IS NULL 
+            OR ef.sourceType = :sourceType
+        ) 
+        AND (
+            :status IS NULL 
+            OR ef.status = :status
+        ) 
+        AND (
+            :keyword IS NULL 
+            OR LOWER(ef.name) LIKE LOWER(CONCAT('%', :keyword, '%'))
+        ) 
+    order by
+        ef.name asc */ select
+            ef1_0.id,
+            ef1_0.category,
+            ef1_0.co2_unit,
+            ef1_0.created_at,
+            ef1_0.created_by,
+            ef1_0.deleted,
+            ef1_0.description,
+            ef1_0.factor_value,
+            ef1_0.name,
+            ef1_0.source_type,
+            ef1_0.status,
+            ef1_0.unit,
+            ef1_0.updated_at,
+            ef1_0.updated_by,
+            ef1_0.valid_from,
+            ef1_0.valid_to 
+        from
+            emission_factors ef1_0 
+        where
+            ef1_0.deleted=0 
+            and (
+                ? is null 
+                or ef1_0.source_type=?
+            ) 
+            and (
+                ? is null 
+                or ef1_0.status=?
+            ) 
+            and (
+                ? is null 
+                or lower(ef1_0.name) like lower(concat('%', ?, '%')) escape ''
+            ) 
+        order by
+            ef1_0.name 
+        limit
+            ?, ?
+2026-07-24 02:08:08 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:08:08 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        ef 
+    FROM
+        EmissionFactor ef 
+    WHERE
+        ef.deleted = false 
+        AND (
+            :sourceType IS NULL 
+            OR ef.sourceType = :sourceType
+        ) 
+        AND (
+            :status IS NULL 
+            OR ef.status = :status
+        ) 
+        AND (
+            :keyword IS NULL 
+            OR LOWER(ef.name) LIKE LOWER(CONCAT('%', :keyword, '%'))
+        ) 
+    order by
+        ef.name asc */ select
+            ef1_0.id,
+            ef1_0.category,
+            ef1_0.co2_unit,
+            ef1_0.created_at,
+            ef1_0.created_by,
+            ef1_0.deleted,
+            ef1_0.description,
+            ef1_0.factor_value,
+            ef1_0.name,
+            ef1_0.source_type,
+            ef1_0.status,
+            ef1_0.unit,
+            ef1_0.updated_at,
+            ef1_0.updated_by,
+            ef1_0.valid_from,
+            ef1_0.valid_to 
+        from
+            emission_factors ef1_0 
+        where
+            ef1_0.deleted=0 
+            and (
+                ? is null 
+                or ef1_0.source_type=?
+            ) 
+            and (
+                ? is null 
+                or ef1_0.status=?
+            ) 
+            and (
+                ? is null 
+                or lower(ef1_0.name) like lower(concat('%', ?, '%')) escape ''
+            ) 
+        order by
+            ef1_0.name 
+        limit
+            ?, ?
+2026-07-24 02:08:12 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:08:12 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        count(n1_0.id) 
+    from
+        notifications n1_0 
+    left join
+        users r1_0 
+            on r1_0.id=n1_0.recipient_id 
+    where
+        r1_0.id=? 
+        and not(n1_0.is_read) 
+        and not(n1_0.deleted)
+2026-07-24 02:08:19 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:08:19 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        ct 
+    FROM
+        CarbonTransaction ct 
+    WHERE
+        ct.deleted = false 
+        AND (
+            :deptId IS NULL 
+            OR ct.department.id = :deptId
+        ) 
+        AND (
+            :from IS NULL 
+            OR ct.transactionDate >= :from
+        ) 
+        AND (
+            :to IS NULL 
+            OR ct.transactionDate <= :to
+        ) 
+        AND (
+            :sourceType IS NULL 
+            OR ct.sourceType = :sourceType
+        ) 
+    order by
+        ct.transactionDate desc */ select
+            ct1_0.id,
+            ct1_0.auto_calculated,
+            ct1_0.co2_unit,
+            ct1_0.created_at,
+            ct1_0.created_by,
+            ct1_0.deleted,
+            ct1_0.department_id,
+            ct1_0.emission_factor_id,
+            ct1_0.emission_value,
+            ct1_0.notes,
+            ct1_0.product_id,
+            ct1_0.quantity,
+            ct1_0.reference_no,
+            ct1_0.source_ref_id,
+            ct1_0.source_type,
+            ct1_0.transaction_date,
+            ct1_0.unit,
+            ct1_0.updated_at,
+            ct1_0.updated_by 
+        from
+            carbon_transactions ct1_0 
+        where
+            ct1_0.deleted=0 
+            and (
+                ? is null 
+                or ct1_0.department_id=?
+            ) 
+            and (
+                ? is null 
+                or ct1_0.transaction_date>=?
+            ) 
+            and (
+                ? is null 
+                or ct1_0.transaction_date<=?
+            ) 
+            and (
+                ? is null 
+                or ct1_0.source_type=?
+            ) 
+        order by
+            ct1_0.transaction_date desc 
+        limit
+            ?, ?
+2026-07-24 02:08:19 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:08:19 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        ct 
+    FROM
+        CarbonTransaction ct 
+    WHERE
+        ct.deleted = false 
+        AND (
+            :deptId IS NULL 
+            OR ct.department.id = :deptId
+        ) 
+        AND (
+            :from IS NULL 
+            OR ct.transactionDate >= :from
+        ) 
+        AND (
+            :to IS NULL 
+            OR ct.transactionDate <= :to
+        ) 
+        AND (
+            :sourceType IS NULL 
+            OR ct.sourceType = :sourceType
+        ) 
+    order by
+        ct.transactionDate desc */ select
+            ct1_0.id,
+            ct1_0.auto_calculated,
+            ct1_0.co2_unit,
+            ct1_0.created_at,
+            ct1_0.created_by,
+            ct1_0.deleted,
+            ct1_0.department_id,
+            ct1_0.emission_factor_id,
+            ct1_0.emission_value,
+            ct1_0.notes,
+            ct1_0.product_id,
+            ct1_0.quantity,
+            ct1_0.reference_no,
+            ct1_0.source_ref_id,
+            ct1_0.source_type,
+            ct1_0.transaction_date,
+            ct1_0.unit,
+            ct1_0.updated_at,
+            ct1_0.updated_by 
+        from
+            carbon_transactions ct1_0 
+        where
+            ct1_0.deleted=0 
+            and (
+                ? is null 
+                or ct1_0.department_id=?
+            ) 
+            and (
+                ? is null 
+                or ct1_0.transaction_date>=?
+            ) 
+            and (
+                ? is null 
+                or ct1_0.transaction_date<=?
+            ) 
+            and (
+                ? is null 
+                or ct1_0.source_type=?
+            ) 
+        order by
+            ct1_0.transaction_date desc 
+        limit
+            ?, ?
+2026-07-24 02:08:22 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:08:22 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        g 
+    FROM
+        EnvironmentalGoal g 
+    WHERE
+        g.deleted = false 
+        AND (
+            :deptId IS NULL 
+            OR g.department.id = :deptId
+        ) 
+        AND (
+            :status IS NULL 
+            OR g.status = :status
+        ) */ select
+            eg1_0.id,
+            eg1_0.created_at,
+            eg1_0.created_by,
+            eg1_0.current_value,
+            eg1_0.deleted,
+            eg1_0.department_id,
+            eg1_0.description,
+            eg1_0.end_date,
+            eg1_0.metric_type,
+            eg1_0.start_date,
+            eg1_0.status,
+            eg1_0.target_value,
+            eg1_0.title,
+            eg1_0.unit,
+            eg1_0.updated_at,
+            eg1_0.updated_by 
+        from
+            environmental_goals eg1_0 
+        where
+            eg1_0.deleted=0 
+            and (
+                ? is null 
+                or eg1_0.department_id=?
+            ) 
+            and (
+                ? is null 
+                or eg1_0.status=?
+            ) 
+        limit
+            ?, ?
+2026-07-24 02:08:22 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:08:22 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        g 
+    FROM
+        EnvironmentalGoal g 
+    WHERE
+        g.deleted = false 
+        AND (
+            :deptId IS NULL 
+            OR g.department.id = :deptId
+        ) 
+        AND (
+            :status IS NULL 
+            OR g.status = :status
+        ) */ select
+            eg1_0.id,
+            eg1_0.created_at,
+            eg1_0.created_by,
+            eg1_0.current_value,
+            eg1_0.deleted,
+            eg1_0.department_id,
+            eg1_0.description,
+            eg1_0.end_date,
+            eg1_0.metric_type,
+            eg1_0.start_date,
+            eg1_0.status,
+            eg1_0.target_value,
+            eg1_0.title,
+            eg1_0.unit,
+            eg1_0.updated_at,
+            eg1_0.updated_by 
+        from
+            environmental_goals eg1_0 
+        where
+            eg1_0.deleted=0 
+            and (
+                ? is null 
+                or eg1_0.department_id=?
+            ) 
+            and (
+                ? is null 
+                or eg1_0.status=?
+            ) 
+        limit
+            ?, ?
+2026-07-24 02:08:33 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:08:33 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        a 
+    FROM
+        CsrActivity a 
+    WHERE
+        a.deleted = false 
+        AND (
+            :status IS NULL 
+            OR a.status = :status
+        ) 
+        AND (
+            :deptId IS NULL 
+            OR a.department.id = :deptId
+        ) 
+        AND (
+            :from IS NULL 
+            OR a.activityDate >= :from
+        ) 
+        AND (
+            :to IS NULL 
+            OR a.activityDate <= :to
+        ) 
+        AND (
+            :keyword IS NULL 
+            OR LOWER(a.title) LIKE LOWER(CONCAT('%', :keyword, '%'))
+        ) 
+    order by
+        a.activityDate desc */ select
+            ca1_0.id,
+            ca1_0.activity_date,
+            ca1_0.category_id,
+            ca1_0.created_at,
+            ca1_0.created_by,
+            ca1_0.deadline,
+            ca1_0.deleted,
+            ca1_0.department_id,
+            ca1_0.description,
+            ca1_0.evidence_required,
+            ca1_0.max_participants,
+            ca1_0.organizer_id,
+            ca1_0.points_reward,
+            ca1_0.status,
+            ca1_0.title,
+            ca1_0.updated_at,
+            ca1_0.updated_by 
+        from
+            csr_activities ca1_0 
+        where
+            ca1_0.deleted=0 
+            and (
+                ? is null 
+                or ca1_0.status=?
+            ) 
+            and (
+                ? is null 
+                or ca1_0.department_id=?
+            ) 
+            and (
+                ? is null 
+                or ca1_0.activity_date>=?
+            ) 
+            and (
+                ? is null 
+                or ca1_0.activity_date<=?
+            ) 
+            and (
+                ? is null 
+                or lower(ca1_0.title) like lower(concat('%', ?, '%')) escape ''
+            ) 
+        order by
+            ca1_0.activity_date desc 
+        limit
+            ?, ?
+2026-07-24 02:08:33 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:08:33 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        a 
+    FROM
+        CsrActivity a 
+    WHERE
+        a.deleted = false 
+        AND (
+            :status IS NULL 
+            OR a.status = :status
+        ) 
+        AND (
+            :deptId IS NULL 
+            OR a.department.id = :deptId
+        ) 
+        AND (
+            :from IS NULL 
+            OR a.activityDate >= :from
+        ) 
+        AND (
+            :to IS NULL 
+            OR a.activityDate <= :to
+        ) 
+        AND (
+            :keyword IS NULL 
+            OR LOWER(a.title) LIKE LOWER(CONCAT('%', :keyword, '%'))
+        ) 
+    order by
+        a.activityDate desc */ select
+            ca1_0.id,
+            ca1_0.activity_date,
+            ca1_0.category_id,
+            ca1_0.created_at,
+            ca1_0.created_by,
+            ca1_0.deadline,
+            ca1_0.deleted,
+            ca1_0.department_id,
+            ca1_0.description,
+            ca1_0.evidence_required,
+            ca1_0.max_participants,
+            ca1_0.organizer_id,
+            ca1_0.points_reward,
+            ca1_0.status,
+            ca1_0.title,
+            ca1_0.updated_at,
+            ca1_0.updated_by 
+        from
+            csr_activities ca1_0 
+        where
+            ca1_0.deleted=0 
+            and (
+                ? is null 
+                or ca1_0.status=?
+            ) 
+            and (
+                ? is null 
+                or ca1_0.department_id=?
+            ) 
+            and (
+                ? is null 
+                or ca1_0.activity_date>=?
+            ) 
+            and (
+                ? is null 
+                or ca1_0.activity_date<=?
+            ) 
+            and (
+                ? is null 
+                or lower(ca1_0.title) like lower(concat('%', ?, '%')) escape ''
+            ) 
+        order by
+            ca1_0.activity_date desc 
+        limit
+            ?, ?
+2026-07-24 02:08:36 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:08:36 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        ep 
+    FROM
+        EmployeeParticipation ep 
+    WHERE
+        ep.deleted = false 
+        AND (
+            :employeeId IS NULL 
+            OR ep.employee.id = :employeeId
+        ) 
+        AND (
+            :activityId IS NULL 
+            OR ep.activity.id = :activityId
+        ) 
+        AND (
+            :status IS NULL 
+            OR ep.approvalStatus = :status
+        ) 
+    order by
+        ep.createdAt desc */ select
+            ep1_0.id,
+            ep1_0.activity_id,
+            ep1_0.approval_status,
+            ep1_0.approved_at,
+            ep1_0.approved_by,
+            ep1_0.completion_date,
+            ep1_0.created_at,
+            ep1_0.created_by,
+            ep1_0.deleted,
+            ep1_0.employee_id,
+            ep1_0.points_earned,
+            ep1_0.proof_file_name,
+            ep1_0.proof_url,
+            ep1_0.remarks,
+            ep1_0.updated_at,
+            ep1_0.updated_by 
+        from
+            employee_participations ep1_0 
+        where
+            ep1_0.deleted=0 
+            and (
+                ? is null 
+                or ep1_0.employee_id=?
+            ) 
+            and (
+                ? is null 
+                or ep1_0.activity_id=?
+            ) 
+            and (
+                ? is null 
+                or ep1_0.approval_status=?
+            ) 
+        order by
+            ep1_0.created_at desc 
+        limit
+            ?, ?
+2026-07-24 02:08:36 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:08:36 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        ep 
+    FROM
+        EmployeeParticipation ep 
+    WHERE
+        ep.deleted = false 
+        AND (
+            :employeeId IS NULL 
+            OR ep.employee.id = :employeeId
+        ) 
+        AND (
+            :activityId IS NULL 
+            OR ep.activity.id = :activityId
+        ) 
+        AND (
+            :status IS NULL 
+            OR ep.approvalStatus = :status
+        ) 
+    order by
+        ep.createdAt desc */ select
+            ep1_0.id,
+            ep1_0.activity_id,
+            ep1_0.approval_status,
+            ep1_0.approved_at,
+            ep1_0.approved_by,
+            ep1_0.completion_date,
+            ep1_0.created_at,
+            ep1_0.created_by,
+            ep1_0.deleted,
+            ep1_0.employee_id,
+            ep1_0.points_earned,
+            ep1_0.proof_file_name,
+            ep1_0.proof_url,
+            ep1_0.remarks,
+            ep1_0.updated_at,
+            ep1_0.updated_by 
+        from
+            employee_participations ep1_0 
+        where
+            ep1_0.deleted=0 
+            and (
+                ? is null 
+                or ep1_0.employee_id=?
+            ) 
+            and (
+                ? is null 
+                or ep1_0.activity_id=?
+            ) 
+            and (
+                ? is null 
+                or ep1_0.approval_status=?
+            ) 
+        order by
+            ep1_0.created_at desc 
+        limit
+            ?, ?
+2026-07-24 02:08:38 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:08:39 [http-nio-8080-exec-4] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.security.access.AccessDeniedException: Access Denied]
+2026-07-24 02:08:39 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:08:39 [http-nio-8080-exec-8] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.security.access.AccessDeniedException: Access Denied]
+2026-07-24 02:08:42 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:08:42 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        count(n1_0.id) 
+    from
+        notifications n1_0 
+    left join
+        users r1_0 
+            on r1_0.id=n1_0.recipient_id 
+    where
+        r1_0.id=? 
+        and not(n1_0.is_read) 
+        and not(n1_0.deleted)
+2026-07-24 02:08:43 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:08:43 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        p 
+    FROM
+        EsgPolicy p 
+    WHERE
+        p.deleted = false 
+        AND (
+            :status IS NULL 
+            OR p.status = :status
+        ) 
+        AND (
+            :category IS NULL 
+            OR p.category = :category
+        ) 
+        AND (
+            :keyword IS NULL 
+            OR LOWER(p.title) LIKE LOWER(CONCAT('%', :keyword, '%'))
+        ) 
+    order by
+        p.effectiveDate desc */ select
+            ep1_0.id,
+            ep1_0.category,
+            ep1_0.created_at,
+            ep1_0.created_by,
+            ep1_0.deleted,
+            ep1_0.description,
+            ep1_0.document_url,
+            ep1_0.effective_date,
+            ep1_0.expiry_date,
+            ep1_0.mandatory,
+            ep1_0.owner_id,
+            ep1_0.policy_code,
+            ep1_0.review_date,
+            ep1_0.status,
+            ep1_0.title,
+            ep1_0.updated_at,
+            ep1_0.updated_by,
+            ep1_0.version 
+        from
+            esg_policies ep1_0 
+        where
+            ep1_0.deleted=0 
+            and (
+                ? is null 
+                or ep1_0.status=?
+            ) 
+            and (
+                ? is null 
+                or ep1_0.category=?
+            ) 
+            and (
+                ? is null 
+                or lower(ep1_0.title) like lower(concat('%', ?, '%')) escape ''
+            ) 
+        order by
+            ep1_0.effective_date desc 
+        limit
+            ?, ?
+2026-07-24 02:08:43 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:08:43 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        p 
+    FROM
+        EsgPolicy p 
+    WHERE
+        p.deleted = false 
+        AND (
+            :status IS NULL 
+            OR p.status = :status
+        ) 
+        AND (
+            :category IS NULL 
+            OR p.category = :category
+        ) 
+        AND (
+            :keyword IS NULL 
+            OR LOWER(p.title) LIKE LOWER(CONCAT('%', :keyword, '%'))
+        ) 
+    order by
+        p.effectiveDate desc */ select
+            ep1_0.id,
+            ep1_0.category,
+            ep1_0.created_at,
+            ep1_0.created_by,
+            ep1_0.deleted,
+            ep1_0.description,
+            ep1_0.document_url,
+            ep1_0.effective_date,
+            ep1_0.expiry_date,
+            ep1_0.mandatory,
+            ep1_0.owner_id,
+            ep1_0.policy_code,
+            ep1_0.review_date,
+            ep1_0.status,
+            ep1_0.title,
+            ep1_0.updated_at,
+            ep1_0.updated_by,
+            ep1_0.version 
+        from
+            esg_policies ep1_0 
+        where
+            ep1_0.deleted=0 
+            and (
+                ? is null 
+                or ep1_0.status=?
+            ) 
+            and (
+                ? is null 
+                or ep1_0.category=?
+            ) 
+            and (
+                ? is null 
+                or lower(ep1_0.title) like lower(concat('%', ?, '%')) escape ''
+            ) 
+        order by
+            ep1_0.effective_date desc 
+        limit
+            ?, ?
+2026-07-24 02:08:46 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:08:46 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        ci 
+    FROM
+        ComplianceIssue ci 
+    WHERE
+        ci.deleted = false 
+        AND (
+            :status IS NULL 
+            OR ci.status = :status
+        ) 
+        AND (
+            :severity IS NULL 
+            OR ci.severity = :severity
+        ) 
+        AND (
+            :ownerId IS NULL 
+            OR ci.owner.id = :ownerId
+        ) 
+        AND (
+            :deptId IS NULL 
+            OR ci.department.id = :deptId
+        ) 
+    order by
+        ci.dueDate asc */ select
+            ci1_0.id,
+            ci1_0.audit_id,
+            ci1_0.category,
+            ci1_0.created_at,
+            ci1_0.created_by,
+            ci1_0.deleted,
+            ci1_0.department_id,
+            ci1_0.description,
+            ci1_0.due_date,
+            ci1_0.overdue_flagged,
+            ci1_0.owner_id,
+            ci1_0.resolution_note,
+            ci1_0.resolved_at,
+            ci1_0.severity,
+            ci1_0.status,
+            ci1_0.title,
+            ci1_0.updated_at,
+            ci1_0.updated_by 
+        from
+            compliance_issues ci1_0 
+        where
+            ci1_0.deleted=0 
+            and (
+                ? is null 
+                or ci1_0.status=?
+            ) 
+            and (
+                ? is null 
+                or ci1_0.severity=?
+            ) 
+            and (
+                ? is null 
+                or ci1_0.owner_id=?
+            ) 
+            and (
+                ? is null 
+                or ci1_0.department_id=?
+            ) 
+        order by
+            ci1_0.due_date 
+        limit
+            ?, ?
+2026-07-24 02:08:46 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:08:46 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        ci 
+    FROM
+        ComplianceIssue ci 
+    WHERE
+        ci.deleted = false 
+        AND (
+            :status IS NULL 
+            OR ci.status = :status
+        ) 
+        AND (
+            :severity IS NULL 
+            OR ci.severity = :severity
+        ) 
+        AND (
+            :ownerId IS NULL 
+            OR ci.owner.id = :ownerId
+        ) 
+        AND (
+            :deptId IS NULL 
+            OR ci.department.id = :deptId
+        ) 
+    order by
+        ci.dueDate asc */ select
+            ci1_0.id,
+            ci1_0.audit_id,
+            ci1_0.category,
+            ci1_0.created_at,
+            ci1_0.created_by,
+            ci1_0.deleted,
+            ci1_0.department_id,
+            ci1_0.description,
+            ci1_0.due_date,
+            ci1_0.overdue_flagged,
+            ci1_0.owner_id,
+            ci1_0.resolution_note,
+            ci1_0.resolved_at,
+            ci1_0.severity,
+            ci1_0.status,
+            ci1_0.title,
+            ci1_0.updated_at,
+            ci1_0.updated_by 
+        from
+            compliance_issues ci1_0 
+        where
+            ci1_0.deleted=0 
+            and (
+                ? is null 
+                or ci1_0.status=?
+            ) 
+            and (
+                ? is null 
+                or ci1_0.severity=?
+            ) 
+            and (
+                ? is null 
+                or ci1_0.owner_id=?
+            ) 
+            and (
+                ? is null 
+                or ci1_0.department_id=?
+            ) 
+        order by
+            ci1_0.due_date 
+        limit
+            ?, ?
+2026-07-24 02:08:50 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:08:50 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        c 
+    FROM
+        Challenge c 
+    WHERE
+        c.deleted = false 
+        AND (
+            :status IS NULL 
+            OR c.status = :status
+        ) 
+        AND (
+            :deptId IS NULL 
+            OR c.department.id = :deptId
+        ) 
+        AND (
+            :categoryId IS NULL 
+            OR c.category.id = :categoryId
+        ) 
+        AND (
+            :keyword IS NULL 
+            OR LOWER(c.title) LIKE LOWER(CONCAT('%', :keyword, '%'))
+        ) 
+    order by
+        c.createdAt desc */ select
+            c1_0.id,
+            c1_0.category_id,
+            c1_0.created_at,
+            c1_0.created_by,
+            c1_0.created_by_user,
+            c1_0.deadline,
+            c1_0.deleted,
+            c1_0.department_id,
+            c1_0.description,
+            c1_0.difficulty,
+            c1_0.evidence_required,
+            c1_0.status,
+            c1_0.title,
+            c1_0.updated_at,
+            c1_0.updated_by,
+            c1_0.xp_reward 
+        from
+            challenges c1_0 
+        where
+            c1_0.deleted=0 
+            and (
+                ? is null 
+                or c1_0.status=?
+            ) 
+            and (
+                ? is null 
+                or c1_0.department_id=?
+            ) 
+            and (
+                ? is null 
+                or c1_0.category_id=?
+            ) 
+            and (
+                ? is null 
+                or lower(c1_0.title) like lower(concat('%', ?, '%')) escape ''
+            ) 
+        order by
+            c1_0.created_at desc 
+        limit
+            ?, ?
+2026-07-24 02:08:50 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:08:50 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        c 
+    FROM
+        Challenge c 
+    WHERE
+        c.deleted = false 
+        AND (
+            :status IS NULL 
+            OR c.status = :status
+        ) 
+        AND (
+            :deptId IS NULL 
+            OR c.department.id = :deptId
+        ) 
+        AND (
+            :categoryId IS NULL 
+            OR c.category.id = :categoryId
+        ) 
+        AND (
+            :keyword IS NULL 
+            OR LOWER(c.title) LIKE LOWER(CONCAT('%', :keyword, '%'))
+        ) 
+    order by
+        c.createdAt desc */ select
+            c1_0.id,
+            c1_0.category_id,
+            c1_0.created_at,
+            c1_0.created_by,
+            c1_0.created_by_user,
+            c1_0.deadline,
+            c1_0.deleted,
+            c1_0.department_id,
+            c1_0.description,
+            c1_0.difficulty,
+            c1_0.evidence_required,
+            c1_0.status,
+            c1_0.title,
+            c1_0.updated_at,
+            c1_0.updated_by,
+            c1_0.xp_reward 
+        from
+            challenges c1_0 
+        where
+            c1_0.deleted=0 
+            and (
+                ? is null 
+                or c1_0.status=?
+            ) 
+            and (
+                ? is null 
+                or c1_0.department_id=?
+            ) 
+            and (
+                ? is null 
+                or c1_0.category_id=?
+            ) 
+            and (
+                ? is null 
+                or lower(c1_0.title) like lower(concat('%', ?, '%')) escape ''
+            ) 
+        order by
+            c1_0.created_at desc 
+        limit
+            ?, ?
+2026-07-24 02:08:52 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:08:52 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:08:52 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        b1_0.id,
+        b1_0.category,
+        b1_0.created_at,
+        b1_0.created_by,
+        b1_0.deleted,
+        b1_0.description,
+        b1_0.icon_url,
+        b1_0.name,
+        b1_0.rule_value,
+        b1_0.status,
+        b1_0.unlock_rule,
+        b1_0.updated_at,
+        b1_0.updated_by 
+    from
+        badges b1_0 
+    where
+        b1_0.status=? 
+        and not(b1_0.deleted)
+2026-07-24 02:08:52 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        eb 
+    FROM
+        EmployeeBadge eb 
+    WHERE
+        eb.employee.id = :empId 
+    ORDER BY
+        eb.awardedAt DESC */ select
+            eb1_0.id,
+            eb1_0.auto_awarded,
+            eb1_0.awarded_at,
+            eb1_0.awarded_by,
+            eb1_0.badge_id,
+            eb1_0.employee_id 
+        from
+            employee_badges eb1_0 
+        where
+            eb1_0.employee_id=? 
+        order by
+            eb1_0.awarded_at desc
+2026-07-24 02:08:52 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:08:52 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:08:52 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        eb 
+    FROM
+        EmployeeBadge eb 
+    WHERE
+        eb.employee.id = :empId 
+    ORDER BY
+        eb.awardedAt DESC */ select
+            eb1_0.id,
+            eb1_0.auto_awarded,
+            eb1_0.awarded_at,
+            eb1_0.awarded_by,
+            eb1_0.badge_id,
+            eb1_0.employee_id 
+        from
+            employee_badges eb1_0 
+        where
+            eb1_0.employee_id=? 
+        order by
+            eb1_0.awarded_at desc
+2026-07-24 02:08:52 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        b1_0.id,
+        b1_0.category,
+        b1_0.created_at,
+        b1_0.created_by,
+        b1_0.deleted,
+        b1_0.description,
+        b1_0.icon_url,
+        b1_0.name,
+        b1_0.rule_value,
+        b1_0.status,
+        b1_0.unlock_rule,
+        b1_0.updated_at,
+        b1_0.updated_by 
+    from
+        badges b1_0 
+    where
+        b1_0.status=? 
+        and not(b1_0.deleted)
+2026-07-24 02:08:54 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:08:54 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    WHERE
+        u.deleted = false 
+    ORDER BY
+        u.xpPoints DESC */ select
+            u1_0.id,
+            u1_0.avatar_url,
+            u1_0.created_at,
+            u1_0.created_by,
+            u1_0.date_of_joining,
+            u1_0.deleted,
+            u1_0.department_id,
+            u1_0.email,
+            u1_0.email_verified,
+            u1_0.employee_id,
+            u1_0.first_name,
+            u1_0.gender,
+            u1_0.is_active,
+            u1_0.job_title,
+            u1_0.last_name,
+            u1_0.password_hash,
+            u1_0.phone,
+            u1_0.redeemable_points,
+            u1_0.role,
+            u1_0.updated_at,
+            u1_0.updated_by,
+            u1_0.xp_points 
+        from
+            users u1_0 
+        where
+            u1_0.deleted=0 
+        order by
+            u1_0.xp_points desc 
+        limit
+            ?, ?
+2026-07-24 02:08:54 [http-nio-8080-exec-1] ERROR c.e.exception.GlobalExceptionHandler - Unexpected error: Could not write JSON: failed to lazily initialize a collection of role: com.ecosphere.entity.User.badges: could not initialize proxy - no Session
+org.springframework.http.converter.HttpMessageNotWritableException: Could not write JSON: failed to lazily initialize a collection of role: com.ecosphere.entity.User.badges: could not initialize proxy - no Session
+	at org.springframework.http.converter.json.AbstractJackson2HttpMessageConverter.writeInternal(AbstractJackson2HttpMessageConverter.java:492)
+	at org.springframework.http.converter.AbstractGenericHttpMessageConverter.write(AbstractGenericHttpMessageConverter.java:114)
+	at org.springframework.web.servlet.mvc.method.annotation.AbstractMessageConverterMethodProcessor.writeWithMessageConverters(AbstractMessageConverterMethodProcessor.java:297)
+	at org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor.handleReturnValue(HttpEntityMethodProcessor.java:245)
+	at org.springframework.web.method.support.HandlerMethodReturnValueHandlerComposite.handleReturnValue(HandlerMethodReturnValueHandlerComposite.java:78)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:136)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:925)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:830)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$FilterObservation$SimpleFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:479)
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:340)
+	at org.springframework.security.web.ObservationFilterChainDecorator.lambda$wrapSecured$0(ObservationFilterChainDecorator.java:82)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:128)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:100)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:131)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:85)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at com.ecosphere.security.JwtAuthenticationFilter.doFilterInternal(JwtAuthenticationFilter.java:63)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$0(ObservationFilterChainDecorator.java:323)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:224)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.lambda$createCacheFilter$3(HandlerMappingIntrospector.java:195)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebMvcSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebMvcSecurityConfiguration.java:230)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:352)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:268)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:109)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1570)
+Caused by: com.fasterxml.jackson.databind.JsonMappingException: failed to lazily initialize a collection of role: com.ecosphere.entity.User.badges: could not initialize proxy - no Session (through reference chain: com.ecosphere.common.response.ApiResponse["data"]->java.util.ArrayList[0]->com.ecosphere.entity.User["badges"])
+	at com.fasterxml.jackson.databind.JsonMappingException.wrapWithPath(JsonMappingException.java:402)
+	at com.fasterxml.jackson.databind.JsonMappingException.wrapWithPath(JsonMappingException.java:361)
+	at com.fasterxml.jackson.databind.ser.std.StdSerializer.wrapAndThrow(StdSerializer.java:323)
+	at com.fasterxml.jackson.databind.ser.std.BeanSerializerBase.serializeFields(BeanSerializerBase.java:780)
+	at com.fasterxml.jackson.databind.ser.BeanSerializer.serialize(BeanSerializer.java:178)
+	at com.fasterxml.jackson.databind.ser.impl.IndexedListSerializer.serializeContents(IndexedListSerializer.java:119)
+	at com.fasterxml.jackson.databind.ser.impl.IndexedListSerializer.serialize(IndexedListSerializer.java:79)
+	at com.fasterxml.jackson.databind.ser.impl.IndexedListSerializer.serialize(IndexedListSerializer.java:18)
+	at com.fasterxml.jackson.databind.ser.BeanPropertyWriter.serializeAsField(BeanPropertyWriter.java:732)
+	at com.fasterxml.jackson.databind.ser.std.BeanSerializerBase.serializeFields(BeanSerializerBase.java:772)
+	at com.fasterxml.jackson.databind.ser.BeanSerializer.serialize(BeanSerializer.java:178)
+	at com.fasterxml.jackson.databind.ser.DefaultSerializerProvider._serialize(DefaultSerializerProvider.java:479)
+	at com.fasterxml.jackson.databind.ser.DefaultSerializerProvider.serializeValue(DefaultSerializerProvider.java:318)
+	at com.fasterxml.jackson.databind.ObjectWriter$Prefetch.serialize(ObjectWriter.java:1572)
+	at com.fasterxml.jackson.databind.ObjectWriter.writeValue(ObjectWriter.java:1061)
+	at org.springframework.http.converter.json.AbstractJackson2HttpMessageConverter.writeInternal(AbstractJackson2HttpMessageConverter.java:483)
+	... 135 common frames omitted
+Caused by: org.hibernate.LazyInitializationException: failed to lazily initialize a collection of role: com.ecosphere.entity.User.badges: could not initialize proxy - no Session
+	at org.hibernate.collection.spi.AbstractPersistentCollection.throwLazyInitializationException(AbstractPersistentCollection.java:634)
+	at org.hibernate.collection.spi.AbstractPersistentCollection.withTemporarySessionIfNeeded(AbstractPersistentCollection.java:217)
+	at org.hibernate.collection.spi.AbstractPersistentCollection.readSize(AbstractPersistentCollection.java:148)
+	at org.hibernate.collection.spi.PersistentBag.size(PersistentBag.java:355)
+	at com.fasterxml.jackson.databind.ser.std.CollectionSerializer.serialize(CollectionSerializer.java:97)
+	at com.fasterxml.jackson.databind.ser.std.CollectionSerializer.serialize(CollectionSerializer.java:25)
+	at com.fasterxml.jackson.databind.ser.BeanPropertyWriter.serializeAsField(BeanPropertyWriter.java:732)
+	at com.fasterxml.jackson.databind.ser.std.BeanSerializerBase.serializeFields(BeanSerializerBase.java:772)
+	... 147 common frames omitted
+2026-07-24 02:08:54 [http-nio-8080-exec-1] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.http.converter.HttpMessageNotWritableException: Could not write JSON: failed to lazily initialize a collection of role: com.ecosphere.entity.User.badges: could not initialize proxy - no Session]
+2026-07-24 02:08:54 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:08:54 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    WHERE
+        u.deleted = false 
+    ORDER BY
+        u.xpPoints DESC */ select
+            u1_0.id,
+            u1_0.avatar_url,
+            u1_0.created_at,
+            u1_0.created_by,
+            u1_0.date_of_joining,
+            u1_0.deleted,
+            u1_0.department_id,
+            u1_0.email,
+            u1_0.email_verified,
+            u1_0.employee_id,
+            u1_0.first_name,
+            u1_0.gender,
+            u1_0.is_active,
+            u1_0.job_title,
+            u1_0.last_name,
+            u1_0.password_hash,
+            u1_0.phone,
+            u1_0.redeemable_points,
+            u1_0.role,
+            u1_0.updated_at,
+            u1_0.updated_by,
+            u1_0.xp_points 
+        from
+            users u1_0 
+        where
+            u1_0.deleted=0 
+        order by
+            u1_0.xp_points desc 
+        limit
+            ?, ?
+2026-07-24 02:08:54 [http-nio-8080-exec-3] ERROR c.e.exception.GlobalExceptionHandler - Unexpected error: Could not write JSON: failed to lazily initialize a collection of role: com.ecosphere.entity.User.badges: could not initialize proxy - no Session
+org.springframework.http.converter.HttpMessageNotWritableException: Could not write JSON: failed to lazily initialize a collection of role: com.ecosphere.entity.User.badges: could not initialize proxy - no Session
+	at org.springframework.http.converter.json.AbstractJackson2HttpMessageConverter.writeInternal(AbstractJackson2HttpMessageConverter.java:492)
+	at org.springframework.http.converter.AbstractGenericHttpMessageConverter.write(AbstractGenericHttpMessageConverter.java:114)
+	at org.springframework.web.servlet.mvc.method.annotation.AbstractMessageConverterMethodProcessor.writeWithMessageConverters(AbstractMessageConverterMethodProcessor.java:297)
+	at org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor.handleReturnValue(HttpEntityMethodProcessor.java:245)
+	at org.springframework.web.method.support.HandlerMethodReturnValueHandlerComposite.handleReturnValue(HandlerMethodReturnValueHandlerComposite.java:78)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:136)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:925)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:830)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$FilterObservation$SimpleFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:479)
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:340)
+	at org.springframework.security.web.ObservationFilterChainDecorator.lambda$wrapSecured$0(ObservationFilterChainDecorator.java:82)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:128)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:100)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:131)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:85)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at com.ecosphere.security.JwtAuthenticationFilter.doFilterInternal(JwtAuthenticationFilter.java:63)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$0(ObservationFilterChainDecorator.java:323)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:224)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.lambda$createCacheFilter$3(HandlerMappingIntrospector.java:195)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebMvcSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebMvcSecurityConfiguration.java:230)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:352)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:268)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:109)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1570)
+Caused by: com.fasterxml.jackson.databind.JsonMappingException: failed to lazily initialize a collection of role: com.ecosphere.entity.User.badges: could not initialize proxy - no Session (through reference chain: com.ecosphere.common.response.ApiResponse["data"]->java.util.ArrayList[0]->com.ecosphere.entity.User["badges"])
+	at com.fasterxml.jackson.databind.JsonMappingException.wrapWithPath(JsonMappingException.java:402)
+	at com.fasterxml.jackson.databind.JsonMappingException.wrapWithPath(JsonMappingException.java:361)
+	at com.fasterxml.jackson.databind.ser.std.StdSerializer.wrapAndThrow(StdSerializer.java:323)
+	at com.fasterxml.jackson.databind.ser.std.BeanSerializerBase.serializeFields(BeanSerializerBase.java:780)
+	at com.fasterxml.jackson.databind.ser.BeanSerializer.serialize(BeanSerializer.java:178)
+	at com.fasterxml.jackson.databind.ser.impl.IndexedListSerializer.serializeContents(IndexedListSerializer.java:119)
+	at com.fasterxml.jackson.databind.ser.impl.IndexedListSerializer.serialize(IndexedListSerializer.java:79)
+	at com.fasterxml.jackson.databind.ser.impl.IndexedListSerializer.serialize(IndexedListSerializer.java:18)
+	at com.fasterxml.jackson.databind.ser.BeanPropertyWriter.serializeAsField(BeanPropertyWriter.java:732)
+	at com.fasterxml.jackson.databind.ser.std.BeanSerializerBase.serializeFields(BeanSerializerBase.java:772)
+	at com.fasterxml.jackson.databind.ser.BeanSerializer.serialize(BeanSerializer.java:178)
+	at com.fasterxml.jackson.databind.ser.DefaultSerializerProvider._serialize(DefaultSerializerProvider.java:479)
+	at com.fasterxml.jackson.databind.ser.DefaultSerializerProvider.serializeValue(DefaultSerializerProvider.java:318)
+	at com.fasterxml.jackson.databind.ObjectWriter$Prefetch.serialize(ObjectWriter.java:1572)
+	at com.fasterxml.jackson.databind.ObjectWriter.writeValue(ObjectWriter.java:1061)
+	at org.springframework.http.converter.json.AbstractJackson2HttpMessageConverter.writeInternal(AbstractJackson2HttpMessageConverter.java:483)
+	... 135 common frames omitted
+Caused by: org.hibernate.LazyInitializationException: failed to lazily initialize a collection of role: com.ecosphere.entity.User.badges: could not initialize proxy - no Session
+	at org.hibernate.collection.spi.AbstractPersistentCollection.throwLazyInitializationException(AbstractPersistentCollection.java:634)
+	at org.hibernate.collection.spi.AbstractPersistentCollection.withTemporarySessionIfNeeded(AbstractPersistentCollection.java:217)
+	at org.hibernate.collection.spi.AbstractPersistentCollection.readSize(AbstractPersistentCollection.java:148)
+	at org.hibernate.collection.spi.PersistentBag.size(PersistentBag.java:355)
+	at com.fasterxml.jackson.databind.ser.std.CollectionSerializer.serialize(CollectionSerializer.java:97)
+	at com.fasterxml.jackson.databind.ser.std.CollectionSerializer.serialize(CollectionSerializer.java:25)
+	at com.fasterxml.jackson.databind.ser.BeanPropertyWriter.serializeAsField(BeanPropertyWriter.java:732)
+	at com.fasterxml.jackson.databind.ser.std.BeanSerializerBase.serializeFields(BeanSerializerBase.java:772)
+	... 147 common frames omitted
+2026-07-24 02:08:54 [http-nio-8080-exec-3] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.http.converter.HttpMessageNotWritableException: Could not write JSON: failed to lazily initialize a collection of role: com.ecosphere.entity.User.badges: could not initialize proxy - no Session]
+2026-07-24 02:08:55 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:08:55 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        r 
+    FROM
+        Reward r 
+    WHERE
+        r.deleted = false 
+        AND (
+            :status IS NULL 
+            OR r.status = :status
+        ) 
+        AND (
+            :keyword IS NULL 
+            OR LOWER(r.name) LIKE LOWER(CONCAT('%', :keyword, '%'))
+        ) 
+    order by
+        r.pointsRequired asc */ select
+            r1_0.id,
+            r1_0.category,
+            r1_0.created_at,
+            r1_0.created_by,
+            r1_0.deleted,
+            r1_0.description,
+            r1_0.expiry_date,
+            r1_0.image_url,
+            r1_0.name,
+            r1_0.points_required,
+            r1_0.status,
+            r1_0.stock,
+            r1_0.updated_at,
+            r1_0.updated_by 
+        from
+            rewards r1_0 
+        where
+            r1_0.deleted=0 
+            and (
+                ? is null 
+                or r1_0.status=?
+            ) 
+            and (
+                ? is null 
+                or lower(r1_0.name) like lower(concat('%', ?, '%')) escape ''
+            ) 
+        order by
+            r1_0.points_required 
+        limit
+            ?, ?
+2026-07-24 02:08:55 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:08:55 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        r 
+    FROM
+        Reward r 
+    WHERE
+        r.deleted = false 
+        AND (
+            :status IS NULL 
+            OR r.status = :status
+        ) 
+        AND (
+            :keyword IS NULL 
+            OR LOWER(r.name) LIKE LOWER(CONCAT('%', :keyword, '%'))
+        ) 
+    order by
+        r.pointsRequired asc */ select
+            r1_0.id,
+            r1_0.category,
+            r1_0.created_at,
+            r1_0.created_by,
+            r1_0.deleted,
+            r1_0.description,
+            r1_0.expiry_date,
+            r1_0.image_url,
+            r1_0.name,
+            r1_0.points_required,
+            r1_0.status,
+            r1_0.stock,
+            r1_0.updated_at,
+            r1_0.updated_by 
+        from
+            rewards r1_0 
+        where
+            r1_0.deleted=0 
+            and (
+                ? is null 
+                or r1_0.status=?
+            ) 
+            and (
+                ? is null 
+                or lower(r1_0.name) like lower(concat('%', ?, '%')) escape ''
+            ) 
+        order by
+            r1_0.points_required 
+        limit
+            ?, ?
+2026-07-24 02:09:01 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:09:01 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:09:01 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:09:01 [http-nio-8080-exec-6] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.security.access.AccessDeniedException: Access Denied]
+2026-07-24 02:09:01 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        d 
+    FROM
+        Department d 
+    WHERE
+        d.deleted = false 
+    ORDER BY
+        d.name */ select
+            d1_0.id,
+            d1_0.code,
+            d1_0.created_at,
+            d1_0.created_by,
+            d1_0.deleted,
+            d1_0.employee_count,
+            d1_0.head_name,
+            d1_0.name,
+            d1_0.parent_id,
+            d1_0.status,
+            d1_0.updated_at,
+            d1_0.updated_by 
+        from
+            departments d1_0 
+        where
+            d1_0.deleted=0 
+        order by
+            d1_0.name
+2026-07-24 02:09:01 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:09:01 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:09:01 [http-nio-8080-exec-4] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.security.access.AccessDeniedException: Access Denied]
+2026-07-24 02:09:01 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        d 
+    FROM
+        Department d 
+    WHERE
+        d.deleted = false 
+    ORDER BY
+        d.name */ select
+            d1_0.id,
+            d1_0.code,
+            d1_0.created_at,
+            d1_0.created_by,
+            d1_0.deleted,
+            d1_0.employee_count,
+            d1_0.head_name,
+            d1_0.name,
+            d1_0.parent_id,
+            d1_0.status,
+            d1_0.updated_at,
+            d1_0.updated_by 
+        from
+            departments d1_0 
+        where
+            d1_0.deleted=0 
+        order by
+            d1_0.name
+2026-07-24 02:09:01 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        c1_0.id,
+        c1_0.code,
+        c1_0.created_at,
+        c1_0.created_by,
+        c1_0.deleted,
+        c1_0.description,
+        c1_0.name,
+        c1_0.status,
+        c1_0.type,
+        c1_0.updated_at,
+        c1_0.updated_by 
+    from
+        categories c1_0 
+    where
+        not(c1_0.deleted)
+2026-07-24 02:09:01 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:09:01 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        c1_0.id,
+        c1_0.code,
+        c1_0.created_at,
+        c1_0.created_by,
+        c1_0.deleted,
+        c1_0.description,
+        c1_0.name,
+        c1_0.status,
+        c1_0.type,
+        c1_0.updated_at,
+        c1_0.updated_by 
+    from
+        categories c1_0 
+    where
+        not(c1_0.deleted)
+2026-07-24 02:09:12 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        u1_0.id,
+        u1_0.avatar_url,
+        u1_0.created_at,
+        u1_0.created_by,
+        u1_0.date_of_joining,
+        u1_0.deleted,
+        u1_0.department_id,
+        u1_0.email,
+        u1_0.email_verified,
+        u1_0.employee_id,
+        u1_0.first_name,
+        u1_0.gender,
+        u1_0.is_active,
+        u1_0.job_title,
+        u1_0.last_name,
+        u1_0.password_hash,
+        u1_0.phone,
+        u1_0.redeemable_points,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.updated_by,
+        u1_0.xp_points 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        and not(u1_0.deleted)
+2026-07-24 02:09:12 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    /* <criteria> */ select
+        count(n1_0.id) 
+    from
+        notifications n1_0 
+    left join
+        users r1_0 
+            on r1_0.id=n1_0.recipient_id 
+    where
+        r1_0.id=? 
+        and not(n1_0.is_read) 
+        and not(n1_0.deleted)

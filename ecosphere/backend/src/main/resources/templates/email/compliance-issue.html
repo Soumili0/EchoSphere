@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Compliance Issue Assigned</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 0; }
+        .container { max-width: 600px; margin: 30px auto; background: #fff; border-radius: 8px; overflow: hidden; }
+        .header { background: #b71c1c; padding: 30px; text-align: center; }
+        .header h1 { color: #fff; margin: 0; }
+        .body { padding: 30px; }
+        .severity-CRITICAL { background: #ffebee; border-left: 4px solid #b71c1c; padding: 12px; }
+        .severity-HIGH { background: #fff3e0; border-left: 4px solid #e65100; padding: 12px; }
+        .severity-MEDIUM { background: #fffde7; border-left: 4px solid #f9a825; padding: 12px; }
+        .severity-LOW { background: #e8f5e9; border-left: 4px solid #2e7d32; padding: 12px; }
+        .btn { display: inline-block; background: #b71c1c; color: #fff !important; padding: 14px 28px; text-decoration: none; border-radius: 6px; font-weight: bold; }
+        .footer { background: #f9f9f9; padding: 20px; text-align: center; color: #888; font-size: 12px; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>⚠ Compliance Issue Assigned</h1>
+    </div>
+    <div class="body">
+        <p>Hello <strong th:text="${name}">User</strong>,</p>
+        <p>A compliance issue has been assigned to you that requires your immediate attention:</p>
+        <div th:class="'severity-' + ${severity}" style="margin: 16px 0; border-radius: 4px;">
+            <strong th:text="${issueTitle}">Issue Title</strong><br>
+            <small>Severity: <strong th:text="${severity}">HIGH</strong></small>
+        </div>
+        <p>Please review this issue in your dashboard and take the necessary corrective action before the due date.</p>
+        <div style="text-align: center; margin: 20px 0;">
+            <a th:href="${dashboardLink}" class="btn">View Issue</a>
+        </div>
+    </div>
+    <div class="footer">
+        <p>&copy; 2024 <span th:text="${appName}">EcoSphere</span>. All rights reserved.</p>
+    </div>
+</div>
+</body>
+</html>
