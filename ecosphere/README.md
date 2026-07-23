@@ -4,25 +4,6 @@
 
 ---
 
-## Table of Contents
-
-1. [Project Overview](#project-overview)
-2. [Architecture](#architecture)
-3. [Tech Stack](#tech-stack)
-4. [Project Structure](#project-structure)
-5. [Prerequisites](#prerequisites)
-6. [Database Setup](#database-setup)
-7. [Backend Setup](#backend-setup)
-8. [Frontend Setup](#frontend-setup)
-9. [Running the Application](#running-the-application)
-10. [Authentication](#authentication)
-11. [API Reference](#api-reference)
-12. [User Roles & Permissions](#user-roles--permissions)
-13. [Core Business Modules](#core-business-modules)
-14. [Environment Configuration](#environment-configuration)
-15. [Troubleshooting](#troubleshooting)
-
----
 
 ## Project Overview
 
@@ -368,4 +349,3 @@ If the app fails with `EcoIcon is not defined`, ensure `frontend/src/components/
 
 - The repository includes a `docs/README.md` with additional documentation.
 - Use the Swagger UI to inspect all backend endpoints and payloads.
-- This README is the main entry point for developers and should be kept in sync with the codebase.
